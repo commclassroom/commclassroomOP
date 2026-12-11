@@ -1,3 +1,3 @@
 # commclassroomOP
 
-Kunal Kushwaha  github amazing..
+Kunal Kushwah is a  great Teacher..
